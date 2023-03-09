@@ -178,7 +178,7 @@ This page displays the shopping cart when there is a product in there to order f
 
 
 
-
+```js
 Store =  {
   Session: {User Object},
 
@@ -229,7 +229,7 @@ Product: {
 			optionalOrderedList: [],
   },
 },
-
+```
 
 
 ![image](https://user-images.githubusercontent.com/107887726/224124255-49959b5b-347b-4f59-b660-a9c2db9d120b.png)
