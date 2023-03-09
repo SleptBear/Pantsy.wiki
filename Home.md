@@ -2,7 +2,7 @@
 
 User Stories
 
- Users
+ Features
 
  Sign Up
 
