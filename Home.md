@@ -182,7 +182,9 @@ This page displays the shopping cart when there is a product in there to order f
 Store =  {
   Session: {User Object},
 
-  Cart: {Cart Object},
+  Cart: {
+    session: {sessionData}
+},
 
   Products: {
 //Use Listings slice when on search or landing page
