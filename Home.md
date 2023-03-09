@@ -7,8 +7,8 @@ Orders (full)
 Search (partial)
 
 
-## User Stories
-Sign Up
+# User Stories
+## Sign Up
 
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 When I'm on the `/signup` page:
@@ -19,7 +19,7 @@ When I enter invalid data on the sign-up form:
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
 
-Log in
+## Log in
 
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 When I'm on the `/login` page:
@@ -30,14 +30,14 @@ When I enter invalid data on the log-in form:
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
 
-Demo User
+## Demo User
 
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
 When I'm on the `/login` page:
 I can click on a Demo User button to log me in and allow me access as a normal user.
 So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-Log Out
+## Log Out
 
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 While on any page of the site:
@@ -45,7 +45,7 @@ I can log out of my account and be redirected to the home page displaying the pr
 So that I can easily log out to keep my information secure.
 While logged out I can still view listings, see comments/reviews, can still add to cart but can’t purchase in checkout unless the user is logged in.
  
-Shopping Cart
+## Shopping Cart
 
 Any user should be able to add items to the shopping cart, to checkout user need to login
 Users will be able to see the total price of all the items that they have added to the cart
@@ -53,20 +53,21 @@ Users will be able to edit quantities of items in the cart
 Users will be able to remove items from the cart
 Once user has completed checkout, they will get an order confirmation
 
-List items for Sale
+## List items for Sale
 
 Registered users will be able to list Pants for sale
 Registered users will be able to edit the listing for the item that they listed.
 Registered users will be able to delete their listing if they choose to
 Users will set a quantity of items in inventory they have for sale
 
-Reviews
+## Reviews
+
 Items listed for sale will have reviews from other users posted
 A user needs to register or log in to create a review
 A user can delete a review they posted
 User that is listing the item for sale cannot post or delete reviews for the item for sale
 
-Search
+## Search
 
 Search feature is available sitewide to any user,
 Search will display results for items upon lookup
@@ -75,8 +76,7 @@ If item does exits, users will see a list of all items that match description
 
 —--------------------------------------------------------------------------------------------------------------------------- 
 
-API ROUTES
-Backend
+# API ROUTES
 
 PantsyReviews (Partial CRUD)
 
