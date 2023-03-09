@@ -52,6 +52,7 @@ Users will be able to see the total price of all the items that they have added 
 Users will be able to edit quantities of items in the cart
 Users will be able to remove items from the cart
 Once user has completed checkout, they will get an order confirmation
+These changes will be implemented in a store redux shape.
 
 ## List items for Sale
 
@@ -203,8 +204,6 @@ Product: {
         reviewData,
         User: {
           userData,
-        },
-        ReviewImages: [imagesData],
       },
       optionalOrderedList: [],
     },
