@@ -1,10 +1,14 @@
 # Welcome to the Pantsy wiki!
 
-User Stories
+## Features 
+Products (full)
+Reviews (partial)
+Orders (full)
+Search (partial)
 
- Features
 
- Sign Up
+## User Stories
+Sign Up
 
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 When I'm on the `/signup` page:
@@ -33,9 +37,6 @@ When I'm on the `/login` page:
 I can click on a Demo User button to log me in and allow me access as a normal user.
 So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-
-
-
 Log Out
 
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
@@ -44,8 +45,6 @@ I can log out of my account and be redirected to the home page displaying the pr
 So that I can easily log out to keep my information secure.
 While logged out I can still view listings, see comments/reviews, can still add to cart but can’t purchase in checkout unless the user is logged in.
  
-
-
 Shopping Cart
 
 Any user should be able to add items to the shopping cart, to checkout user need to login
@@ -60,7 +59,6 @@ Registered users will be able to list Pants for sale
 Registered users will be able to edit the listing for the item that they listed.
 Registered users will be able to delete their listing if they choose to
 Users will set a quantity of items in inventory they have for sale
-
 
 Reviews
 Items listed for sale will have reviews from other users posted
