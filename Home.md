@@ -4,7 +4,8 @@
 Products (full)
 Reviews (partial)
 Orders (full)
-Search (partial)
+Search (partial) 
+TBD waiting on approval
 
 
 # User Stories
