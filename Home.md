@@ -78,44 +78,36 @@ If item does exits, users will see a list of all items that match description
 
 # API ROUTES
 
-PantsyReviews (Partial CRUD)
+## Reviews
 
 A logged in user may create a review (not on there own listing) without causing a refresh/redirect.
 POST /api/product/:id/reviews
+
 A user, whether logged in or not, can still view their recent reviews that they made on a listing.
 GET /api/reviews/current
+
 A user whether logged in or not, can review all reviews that belongs to the listing specified by id
 GET /api/product/:id/reviews
+
 A logged in user may delete one of their own reviews that they see a listing without causing a refresh/redirect (only re-render).
 DELETE /api/reviews/:id
 
-Listing (FULL CRUD)
+## Listings
 A logged in user can create/post a listing (create/post listing)
 POST /api/listings
+
 A user whether logged in or not can still view the individual listings (individual listing)
 GET /api/listings/:listingId
+
 A user whether logged in or not call still view ALL the listings (all listing)
 GET /api/listings
+
 A user ONLY when logged in can edit their user only (edit listing)
 PUT /api/listings/:listingId
+
 A logged in user may delete one of their own listing that they see a listing without causing a refresh (only redirect to home page).
 DELETE /api/listing/:id
 
-
-
-
-```
-Orders (yellow = need to include) DB!!!
-Logged in user can post their cart if items in stock
-POST /api/order
-User can view their previous orders
-GET /api/order/current
-Note: could set this up in a user profile section instead and change this route
-User can edit their order if it has not shipped
-PUT /api/order/:id
-User can Cancel their order if it has not shipped
-DELETE /api/order/:id
-```
 
 Shopping Cart (FULL CRUD) STATE!!!!
 A logged in user can create/post a product so it shows in the shopping cart.
