@@ -2,9 +2,9 @@
 
 ## Features 
 Products (full)
+Shopping Cart (Full) 
 Reviews (partial)
-Orders (full)
-Search (partial) 
+Orders (Partial)
 TBD waiting on approval
 
 
