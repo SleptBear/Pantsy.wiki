@@ -55,7 +55,7 @@ Users will be able to remove items from the cart
 User will be able to see checkout option to complete order
 
 
-## List items for Sale
+## Products
 
 Registered users will be able to list Pants for sale
 Registered users will be able to edit the listing for the item that they listed.
