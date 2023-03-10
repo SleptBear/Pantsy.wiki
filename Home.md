@@ -48,12 +48,12 @@ While logged out I can still view listings, see comments/reviews, can still add 
  
 ## Shopping Cart
 
-Any user should be able to add items to the shopping cart, to checkout user need to login
+Any user should be able to add items to the shopping cart,
 Users will be able to see the total price of all the items that they have added to the cart
 Users will be able to edit quantities of items in the cart
 Users will be able to remove items from the cart
-Once user has completed checkout, they will get an order confirmation
-These changes will be implemented in a store redux shape.
+User will be able to see checkout option to complete order
+
 
 ## List items for Sale
 
@@ -69,7 +69,13 @@ A user needs to register or log in to create a review
 A user can delete a review they posted
 User that is listing the item for sale cannot post or delete reviews for the item for sale
 
-## Search
+## Orders
+
+Users will need to be logged in in order to complete checkout process and place order.
+Once order is converted users can see their current/past orders.
+Users will be able to delete orders that have not been shipped.
+
+## Search (Future Feature)
 
 Search feature is available sitewide to any user,
 Search will display results for items upon lookup
