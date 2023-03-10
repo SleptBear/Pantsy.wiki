@@ -183,7 +183,7 @@ Store =  {
   Session: {User Object},
 
   Cart: {
-    session: {sessionData}
+    Shopping_Cart: {CartData}
 },
 
   Products: {
