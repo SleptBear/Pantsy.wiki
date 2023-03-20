@@ -175,7 +175,7 @@ This page displays the shopping cart when there is a product in there to order f
 
 
 
-
+## Redux Store Shape
 
 ```js
 Store =  {
@@ -232,5 +232,6 @@ Product: {
 {[productId]: {productData}}
 ```
 
+## Database Schema
 ![image](https://user-images.githubusercontent.com/107887726/226255808-778a3820-dbc6-42e0-8424-aa54359bf46c.png)
 
