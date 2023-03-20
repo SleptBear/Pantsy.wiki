@@ -73,13 +73,12 @@ User that is listing the item for sale cannot post or delete reviews for the ite
 
 Users will need to be logged in in order to complete checkout process and place order.
 Once order is converted users can see their current/past orders.
-Users will be able to delete orders that have not been shipped.
 
-## Search (Future Feature)
+## Search 
 
 Search feature is available sitewide to any user,
 Search will display results for items upon lookup
-If item does not exist, users will see a Item Not Listed message
+If item does not exist, users will see a "No such results found"
 If item does exits, users will see a list of all items that match description
 
 —--------------------------------------------------------------------------------------------------------------------------- 
