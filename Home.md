@@ -179,22 +179,22 @@ This page displays the shopping cart when there is a product in there to order f
 
 ```js
 Store =  {
-  Session: {User Object},
+  Session: {user: {userData}},
 
   Cart: {
-    Shopping_Cart: {CartData}
+    {CartData}
 },
 
   Products: {
 //Use Listings slice when on search or landing page
-	Listings: {
+	allProducts: {
        [productId]: {
          productData,
    },
   optionalOrderedList: [],
   },
 //Use Listing slice when on individual product page
-     Listing: {
+     singleProduct: {
        productData,
        ProductImages: [imagesData],
        User: {
@@ -228,6 +228,8 @@ Product: {
 			optionalOrderedList: [],
   },
 },
+    Search:
+{[productId]: {productData}}
 ```
 
 
