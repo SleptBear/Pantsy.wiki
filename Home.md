@@ -232,5 +232,5 @@ Product: {
 {[productId]: {productData}}
 ```
 
+![image](https://user-images.githubusercontent.com/107887726/226255808-778a3820-dbc6-42e0-8424-aa54359bf46c.png)
 
-![image](https://user-images.githubusercontent.com/107887726/224190851-b8c01a22-1e52-4e7f-9306-0201659c14da.png)
