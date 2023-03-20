@@ -1,13 +1,5 @@
 # Welcome to the Pantsy wiki!
 
-## Features 
-Products (full)
-Shopping Cart (Full) 
-Reviews (partial)
-Orders (Partial)
-TBD waiting on approval
-
-
 # User Stories
 ## Sign Up
 
