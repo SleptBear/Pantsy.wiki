@@ -171,7 +171,7 @@ This page displays the shopping cart when there is a product in there to order f
 
 ```js
 Store =  {
-  Session: {isAuth: {Boolean}, user: {userData}},
+  Session: {user: {userData}},
 
   Cart: {
     {CartData}
